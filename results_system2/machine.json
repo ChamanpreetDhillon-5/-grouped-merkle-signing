@@ -1,0 +1,14 @@
+{
+    "cpu":  "AMD Ryzen 5 5500U with Radeon Graphics",
+    "base_mhz":  2100,
+    "cores":  6,
+    "logical":  12,
+    "ram_gb":  7.33,
+    "os":  "Microsoft Windows 11 Home Single Language 10.0.26300",
+    "fixed_plan":  true,
+    "single_logical_cpu":  4,
+    "core_list":  "1,2,4,6",
+    "reps":  50,
+    "runs":  3,
+    "started":  "2026-12-25T10:28:02"
+}

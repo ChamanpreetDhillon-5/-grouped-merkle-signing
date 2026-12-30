@@ -1,0 +1,11 @@
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test published_sizes_of_the_plan ... ok
+test out_of_range_value_is_rejected_even_with_a_valid_signature ... ok
+test wrong_index_and_wrong_signer_are_rejected ... ok
+test replay_rule ... ok
+test altered_bytes_are_rejected ... ok
+test batch_verifier_finds_one_bad_proof_among_many ... ok
+test honest_records_are_accepted_and_sizes_match_the_model ... ok
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.61s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
